@@ -1,30 +1,20 @@
-### Hi there 👋
+# Lim Kian Hean
 
-#### Currently Senior SRE at Trading Technologies
-#### 💻 Full Stack Developer ⚙️ >9yrs Python 🌎 >2yr ReactJS ☁️ Certified AWS SA/SysOps/Dev Associate
+Principal Platform Engineer at Trading Technologies — I build and run the multi-region AWS platform behind live trading systems.
 
-Finance professional with 10 years of experience in the Finance/Fintech space stretching from ETFs/Benchmarking to Low Latency Trading. Passionate Full Stack Developer with over 7 years of professional experience building cloud/on-premise systems in Python. 1+ years’ experience building React Web Apps powered by GQL. Holds all 3 associate level AWS Certifications
+15+ years in Singapore, split between infrastructure and finance: SRE and platform engineering for trading technology, and before that, index valuation and quant development at SGX and IHS Markit.
 
-Familiarity with a range of computational languages, frameworks and cloud infrastructure:
+**What I do**
 
-- 9 years Python using Frameworks such as Pandas/Numpy/Django/Flask
-- 2 years ReactJS/GraphQL
-- 5 years Amazon Webservices (AWS CSA/Dev/Sysops Certified)
+- Multi-account, multi-region AWS architecture with Terraform/Terramate IaC
+- CI/CD at scale — GitHub Actions on a self-managed Kubernetes runner fleet (Actions Runner Controller), workloads containerised on Docker/ECS
+- Observability and incident response across Grafana, Prometheus, CloudWatch and PagerDuty
+- SRE practice: runbook automation, disaster recovery, on-call that people don't dread
+- Production Python, and React/GraphQL when the job needs a front end
 
-LinkedIn Profile
-www.linkedin.com/in/kianhean
+**In public, on this profile**
 
-<!--
-**kianhean/kianhean** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- [singapore-homeassistant](https://github.com/kianhean/singapore-homeassistant) — HACS integration for Singapore: utility tariffs, COE results, live weather, train status, public holidays
+- [sp_api](https://github.com/kianhean/sp_api) — async Python client for SP Services electricity and water usage
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[kianhean@gmail.com](mailto:kianhean@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kianhean) · Singapore, UTC+8
