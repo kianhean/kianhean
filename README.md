@@ -34,13 +34,17 @@ Your next bus, in one big number. A free, ad-free Singapore bus arrival and MRT 
 
 [**Download on the App Store**](https://apps.apple.com/sg/app/wheremybussg-sg-bus-arrivals/id6843821092) · [Android beta](https://wheremybussg.com/android) · [Website](https://wheremybussg.com)
 
-### 🚧 [JamWatch](https://jamwatchsg.com)
+### 🚗 [JamWatch](https://jamwatchsg.com)
 
 Live SG–MY border wait times for Woodlands Causeway and Tuas Second Link, with home-screen widgets. iOS · watchOS · CarPlay · Android.
+
+[**Download on the App Store**](https://apps.apple.com/sg/app/jamwatch/id6759846679) · [Google Play](https://play.google.com/store/apps/details?id=com.exp00.JamWatch) · [Website](https://jamwatchsg.com)
 
 ### 📚 [百分百 · Learn100](https://learn100.app)
 
 Chinese vocabulary ranked by Singapore PSLE exam frequency: 5,700+ phrases from 400+ real P3–P6 exam papers. iOS · Android.
+
+[**Download on the App Store**](https://apps.apple.com/sg/app/100-%E7%99%BE%E5%88%86%E7%99%BE/id6760103434) · [Google Play](https://play.google.com/store/apps/details?id=com.exp00.x100App) · [Website](https://learn100.app)
 
 ### 🍎 [Buy What Fruit](https://buywhatfruit.com)
 
