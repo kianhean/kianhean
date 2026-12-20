@@ -2,7 +2,7 @@
 
 ### Principal Platform Engineer — I keep live trading systems up across multiple AWS regions.
 
-📍 Singapore (UTC+8) · ✉️ [kianhean@gmail.com](mailto:kianhean@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/kianhean)
+📍 Singapore (UTC+8) · ✉️ [kianhean@gmail.com](mailto:kianhean@gmail.com) · 🌐 [kianhean.com](https://kianhean.com) · 💼 [LinkedIn](https://www.linkedin.com/in/kianhean)
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
@@ -34,13 +34,23 @@ Your next bus, in one big number. A free, ad-free Singapore bus arrival and MRT 
 
 [**Download on the App Store**](https://apps.apple.com/sg/app/wheremybussg-sg-bus-arrivals/id6843821092) · [Android beta](https://wheremybussg.com/android) · [Website](https://wheremybussg.com)
 
-### 🏠 [singapore-homeassistant](https://github.com/kianhean/singapore-homeassistant)
+### 🚧 [JamWatch](https://jamwatchsg.com)
 
-🇸🇬 Singapore for Home Assistant: 🌦️ weather · 😷 PSI · 🚇 MRT/LRT · 🚗 COE · 🔌 tariffs · 🌊 floods · 🦟 dengue · ⚡ lightning. In HACS, no API keys. ([ha.kianhean.com](https://ha.kianhean.com/))
+Live SG–MY border wait times for Woodlands Causeway and Tuas Second Link, with home-screen widgets. iOS · watchOS · CarPlay · Android.
 
-### ⚡ [sp_api](https://github.com/kianhean/sp_api)
+### 📚 [百分百 · Learn100](https://learn100.app)
 
-Async Python client for SP Services electricity and water usage.
+Chinese vocabulary ranked by Singapore PSLE exam frequency: 5,700+ phrases from 400+ real P3–P6 exam papers. iOS · Android.
+
+### 🍎 [Buy What Fruit](https://buywhatfruit.com)
+
+What fruit is in season in Singapore this month: which origin and variety to buy, and how to pick a good one.
+
+### 🏠 [Singapore for Home Assistant](https://github.com/kianhean/singapore-homeassistant)
+
+Home Assistant integration for Singapore: SP Group electricity & water, NEA weather, PSI, MRT/LRT status, COE results, flash floods, carparks and 30+ official feeds. In HACS, no API keys. ([ha.kianhean.com](https://ha.kianhean.com/))
+
+More at [kianhean.com](https://kianhean.com).
 
 ---
 
